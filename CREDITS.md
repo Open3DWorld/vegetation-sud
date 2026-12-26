@@ -1,6 +1,6 @@
 # Crédits
 
-Modifications : géométrie simplifiée, textures réduites à 256 px, matériaux convertis.
+Modifications : mise à une hauteur indicative, géométrie simplifiée, textures réduites à 256 px, matériaux convertis.
 
 | Fichier | Auteur | Licence | Source |
 |---|---|---|---|

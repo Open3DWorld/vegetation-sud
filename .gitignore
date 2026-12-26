@@ -3,3 +3,4 @@ node_modules/
 planche.py
 sheet.py
 preparer.py
+echelle.py
