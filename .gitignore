@@ -1,0 +1,5 @@
+node_modules/
+*.log
+planche.py
+sheet.py
+preparer.py
